@@ -1,68 +1,46 @@
 <div align="center">
 
-<h1>Hi there 👋</h1>
+<h1>Hi there</h1>
 
-<a href="https://github.com/Viveks063">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=36BCF7&center=true&vCenter=true&random=false&width=650&lines=I'm+Vivek+%F0%9F%91%8B;Cloud+%26+DevOps+Engineer;Building+with+Azure+%26+AWS;Software+Developer+%7C+AI%2FML+Explorer" alt="Typing introduction: I'm Vivek, Cloud and DevOps Engineer, building with Azure and AWS, Software Developer and AI/ML Explorer" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=36BCF7&center=true&vCenter=true&random=false&width=650&lines=I'm+Vivek;Cloud+%26+DevOps+Engineer;Building+with+Azure+%26+AWS;Software+Developer+%7C+AI%2FML+Explorer" alt="Typing introduction: I'm Vivek, Cloud and DevOps Engineer, building with Azure and AWS, Software Developer and AI/ML Explorer" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-Viveks063-181717?style=for-the-badge&logo=github)](https://github.com/Viveks063)
-[![Repositories](https://img.shields.io/badge/Explore-my_repositories-2f80ed?style=for-the-badge&logo=github)](https://github.com/Viveks063?tab=repositories)
+[GitHub](https://github.com/Viveks063) · [All repositories](https://github.com/Viveks063?tab=repositories)
 
 </div>
 
-## 👋 About me
+## About me
 
 I build across cloud infrastructure, automation, APIs, web and mobile applications, and applied AI/ML. My repositories range from Azure and AWS infrastructure labs to deployed services, browser tools, and machine-learning projects.
 
-## 🧭 What I work on
+## Skills and areas of work
 
-| ☁️ Cloud & infrastructure | 🚀 DevOps & delivery |
-| --- | --- |
-| Azure · AWS · Terraform · Ansible · networking · WAF · multi-tier infrastructure | Docker · Kubernetes · Amazon ECS · Argo CD · GitOps · GitHub Actions · CI/CD · NGINX |
+**Cloud and infrastructure**  
+Azure · AWS · Terraform · Ansible · networking · WAF · multi-tier infrastructure
 
-| 🧩 Backend & APIs | 🧠 AI/ML & applications |
-| --- | --- |
-| Python · Flask · Django REST Framework · Java · Spring Boot · REST APIs | Machine learning · deep learning · LSTM · image captioning · computer vision · OpenCV · MediaPipe · web · Chrome extensions · Android |
+**DevOps and delivery**  
+Docker · Kubernetes · Amazon ECS · Argo CD · GitOps · GitHub Actions · CI/CD · NGINX
 
-## ✨ Featured projects
+**Backend and APIs**  
+Python · Flask · Django REST Framework · Java · Spring Boot · REST APIs
 
-<table>
-  <tr>
-    <td width="50%"><strong>☁️ Azure infrastructure</strong><br/><a href="https://github.com/Viveks063/azure-enterprise-appgateway-waf">App Gateway + WAF</a> · <a href="https://github.com/Viveks063/azure-hub-spoke-network-architecture">Hub-Spoke Network</a><br/>Enterprise cloud patterns, networking, and security.</td>
-    <td width="50%"><strong>⚙️ Infrastructure as Code</strong><br/><a href="https://github.com/Viveks063/terraform-multi-env">Terraform Multi-Environment</a> · <a href="https://github.com/Viveks063/azure-enterprise-ansible-fleet">Ansible Fleet</a><br/>Repeatable environments and configuration automation.</td>
-  </tr>
-  <tr>
-    <td width="50%"><strong>🔁 GitOps & delivery</strong><br/><a href="https://github.com/Viveks063/argocd-gitops-lab">Argo CD GitOps Lab</a> · <a href="https://github.com/Viveks063/aws-cicd-ecs-demo">AWS CI/CD on ECS</a><br/>Deployment workflows for cloud-native applications.</td>
-    <td width="50%"><strong>🧠 AI, vision & social impact</strong><br/><a href="https://github.com/Viveks063/Gesture-Math-Solver">Gesture Math Solver</a> · <a href="https://github.com/Viveks063/agent-sentinel-final">Agent Sentinel</a> · <a href="https://github.com/Viveks063/CivicEye">CivicEye</a><br/>Applied ML, verification, and civic reporting projects.</td>
-  </tr>
-</table>
+**AI/ML and applications**  
+Machine learning · deep learning · LSTM · image captioning · computer vision · OpenCV · MediaPipe · web · Chrome extensions · Android
 
-## 🛠️ Technology toolkit
+## Featured projects
 
-<div align="center">
+- **Azure infrastructure:** [App Gateway + WAF](https://github.com/Viveks063/azure-enterprise-appgateway-waf) · [Hub-Spoke Network](https://github.com/Viveks063/azure-hub-spoke-network-architecture) — cloud networking and security patterns.
+- **Infrastructure as Code:** [Terraform Multi-Environment](https://github.com/Viveks063/terraform-multi-env) · [Ansible Fleet](https://github.com/Viveks063/azure-enterprise-ansible-fleet) — repeatable environments and configuration automation.
+- **GitOps and delivery:** [Argo CD GitOps Lab](https://github.com/Viveks063/argocd-gitops-lab) · [AWS CI/CD on ECS](https://github.com/Viveks063/aws-cicd-ecs-demo) — cloud-native delivery workflows.
+- **AI, vision, and social impact:** [Gesture Math Solver](https://github.com/Viveks063/Gesture-Math-Solver) · [Agent Sentinel](https://github.com/Viveks063/agent-sentinel-final) · [CivicEye](https://github.com/Viveks063/CivicEye) — applied ML, verification, and civic reporting.
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
+## Technology
 
-</div>
+Azure · AWS · Terraform · Ansible · Docker · Kubernetes · Argo CD · GitHub Actions · Python · Java · Spring Boot · Django · OpenCV · MediaPipe
 
-## 🗂️ Project archive
+## Project archive
 
 <details>
-<summary><strong>Browse all public repositories by area</strong></summary>
+<summary>Browse public repositories by area</summary>
 
 ### Cloud, DevOps, and infrastructure
 
@@ -82,10 +60,6 @@ I build across cloud infrastructure, automation, APIs, web and mobile applicatio
 
 </details>
 
-<div align="center">
+---
 
-### Thanks for stopping by 👋
-
-[View all repositories](https://github.com/Viveks063?tab=repositories) · [Visit my profile](https://github.com/Viveks063)
-
-</div>
+[GitHub profile](https://github.com/Viveks063) · [Browse all repositories](https://github.com/Viveks063?tab=repositories)
