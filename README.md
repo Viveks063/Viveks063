@@ -1,47 +1,40 @@
 <div align="center">
 
-# Hi, I'm Vivek 👋
-
-### Cloud · DevOps · Software · AI/ML
-
-I build across cloud infrastructure, automation, APIs, web and mobile applications, and applied AI/ML. This profile brings together the areas I work in and projects published on GitHub.
+<img src="./assets/profile-banner.svg" alt="Vivek — cloud, DevOps, software, and AI/ML portfolio" width="100%" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-Viveks063-181717?style=for-the-badge&logo=github)](https://github.com/Viveks063)
+[![Repositories](https://img.shields.io/badge/Explore-my_repositories-2f80ed?style=for-the-badge&logo=github)](https://github.com/Viveks063?tab=repositories)
 
 </div>
 
----
+## 👋 About me
 
-## Skills & areas of work
+I build across cloud infrastructure, automation, APIs, web and mobile applications, and applied AI/ML. My repositories range from Azure and AWS infrastructure labs to deployed services, browser tools, and machine-learning projects.
 
-**Cloud and infrastructure:** Azure, AWS, Terraform, Ansible, networking, application gateways, WAF, multi-tier infrastructure, and multi-environment deployments.
+## 🧭 What I work on
 
-**Containers and delivery:** Docker, Kubernetes, Amazon ECS, Argo CD, GitOps, GitHub Actions, CI/CD, and NGINX.
-
-**Backend and APIs:** Python, Flask, Django REST Framework, Java, Spring Boot, REST APIs, and application deployment.
-
-**AI, machine learning, and computer vision:** Python-based ML and deep learning, LSTM text prediction, image captioning, image classification, recommendation systems, OpenCV, and MediaPipe.
-
-**Web, browser, and mobile development:** portfolio and web applications, Chrome extensions, Android applications, and utility apps.
-
-## Featured work
-
-| Project | Focus |
+| ☁️ Cloud & infrastructure | 🚀 DevOps & delivery |
 | --- | --- |
-| [Azure Enterprise App Gateway + WAF](https://github.com/Viveks063/azure-enterprise-appgateway-waf) | Azure application gateway and web application firewall |
-| [Azure Hub-Spoke Network](https://github.com/Viveks063/azure-hub-spoke-network-architecture) | Cloud network architecture |
-| [Azure Three-Tier Infrastructure](https://github.com/Viveks063/azure-enterprise-three-tier-infrastructure) | Three-tier infrastructure design |
-| [Terraform Multi-Environment](https://github.com/Viveks063/terraform-multi-env) | Infrastructure as Code across environments |
-| [Ansible Fleet](https://github.com/Viveks063/azure-enterprise-ansible-fleet) | Enterprise-style configuration automation |
-| [Argo CD GitOps Lab](https://github.com/Viveks063/argocd-gitops-lab) | GitOps deployment workflows |
-| [Task Manager API](https://github.com/Viveks063/task-manager-api) | Flask API deployed on Kubernetes with CI/CD |
-| [AWS CI/CD on ECS](https://github.com/Viveks063/aws-cicd-ecs-demo) | Container delivery on AWS ECS |
-| [Agent Sentinel](https://github.com/Viveks063/agent-sentinel-final) | Misinformation verification project |
-| [CivicEye](https://github.com/Viveks063/CivicEye) | Citizen reporting for smart governance |
-| [Focus Detective](https://github.com/Viveks063/Focus-Detective) | Browser focus and productivity extension |
-| [Gesture Math Solver](https://github.com/Viveks063/Gesture-Math-Solver) | Hand-tracking math solver using MediaPipe and OpenCV |
+| Azure · AWS · Terraform · Ansible · networking · WAF · multi-tier infrastructure | Docker · Kubernetes · Amazon ECS · Argo CD · GitOps · GitHub Actions · CI/CD · NGINX |
 
-## Technology toolkit
+| 🧩 Backend & APIs | 🧠 AI/ML & applications |
+| --- | --- |
+| Python · Flask · Django REST Framework · Java · Spring Boot · REST APIs | Machine learning · deep learning · LSTM · image captioning · computer vision · OpenCV · MediaPipe · web · Chrome extensions · Android |
+
+## ✨ Featured projects
+
+<table>
+  <tr>
+    <td width="50%"><strong>☁️ Azure infrastructure</strong><br/><a href="https://github.com/Viveks063/azure-enterprise-appgateway-waf">App Gateway + WAF</a> · <a href="https://github.com/Viveks063/azure-hub-spoke-network-architecture">Hub-Spoke Network</a><br/>Enterprise cloud patterns, networking, and security.</td>
+    <td width="50%"><strong>⚙️ Infrastructure as Code</strong><br/><a href="https://github.com/Viveks063/terraform-multi-env">Terraform Multi-Environment</a> · <a href="https://github.com/Viveks063/azure-enterprise-ansible-fleet">Ansible Fleet</a><br/>Repeatable environments and configuration automation.</td>
+  </tr>
+  <tr>
+    <td width="50%"><strong>🔁 GitOps & delivery</strong><br/><a href="https://github.com/Viveks063/argocd-gitops-lab">Argo CD GitOps Lab</a> · <a href="https://github.com/Viveks063/aws-cicd-ecs-demo">AWS CI/CD on ECS</a><br/>Deployment workflows for cloud-native applications.</td>
+    <td width="50%"><strong>🧠 AI, vision & social impact</strong><br/><a href="https://github.com/Viveks063/Gesture-Math-Solver">Gesture Math Solver</a> · <a href="https://github.com/Viveks063/agent-sentinel-final">Agent Sentinel</a> · <a href="https://github.com/Viveks063/CivicEye">CivicEye</a><br/>Applied ML, verification, and civic reporting projects.</td>
+  </tr>
+</table>
+
+## 🛠️ Technology toolkit
 
 <div align="center">
 
@@ -58,13 +51,14 @@ I build across cloud infrastructure, automation, APIs, web and mobile applicatio
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
 
 </div>
 
-## Project archive
+## 🗂️ Project archive
 
 <details>
-<summary>Browse all public repositories by area</summary>
+<summary><strong>Browse all public repositories by area</strong></summary>
 
 ### Cloud, DevOps, and infrastructure
 
@@ -84,7 +78,10 @@ I build across cloud infrastructure, automation, APIs, web and mobile applicatio
 
 </details>
 
-## Connect
+<div align="center">
 
-- GitHub: [@Viveks063](https://github.com/Viveks063)
-- [Browse all repositories](https://github.com/Viveks063?tab=repositories)
+### Thanks for stopping by 👋
+
+[View all repositories](https://github.com/Viveks063?tab=repositories) · [Visit my profile](https://github.com/Viveks063)
+
+</div>
