@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Vivek — cloud, DevOps, software, and AI/ML portfolio" width="100%" />
+<h1>Hi there 👋</h1>
+
+<a href="https://github.com/Viveks063">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=36BCF7&center=true&vCenter=true&random=false&width=650&lines=I'm+Vivek+%F0%9F%91%8B;Cloud+%26+DevOps+Engineer;Building+with+Azure+%26+AWS;Software+Developer+%7C+AI%2FML+Explorer" alt="Typing introduction: I'm Vivek, Cloud and DevOps Engineer, building with Azure and AWS, Software Developer and AI/ML Explorer" />
+</a>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Viveks063-181717?style=for-the-badge&logo=github)](https://github.com/Viveks063)
 [![Repositories](https://img.shields.io/badge/Explore-my_repositories-2f80ed?style=for-the-badge&logo=github)](https://github.com/Viveks063?tab=repositories)
